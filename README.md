@@ -13,31 +13,31 @@
 
 ---
 
-### What I'm working on
+## What I'm working on
 
 - **[Alfan Studio](https://alfanstudio.cv)**: websites, short-form video edits, 3D assets, and motion graphics for clients
 - **[Personal portfolio](https://alfan-januar.my.id)**: my developer and sales work in one place
 - **Interactive study hubs** for my university courses: economics, algorithms, and digital business
 - **Animated story shorts** built with Three.js scenes and illustrated characters
 
-### Tools I use
+## Tools I use
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,astro,tailwind,html,css&theme=dark" alt="Web stack"/>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,astro,tailwind,html,css&theme=dark" alt="TypeScript, JavaScript, React, Next.js, Astro, Tailwind CSS, HTML and CSS"/>
   <br/>
-  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,flutter,threejs,figma,git,vercel,cloudflare,linux&theme=dark" alt="Mobile, design and tooling"/>
+  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,flutter,threejs,figma,git,vercel,cloudflare,linux&theme=dark" alt="Kotlin, Android Studio, Flutter, Three.js, Figma, Git, Vercel, Cloudflare and Linux"/>
 </p>
 
-### Background
+## Background
 
 - Frontend Developer (UI/UX) intern at **PT Akur Pratama (Yogya Center)**: warehouse management and self-checkout apps
 - Software Engineering (RPL) at SMKS MedikaCom Bandung, now Digital Business at STT Mandala
 
-### Contributions
+## Contributions
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Fanllylps/Fanllylps/output/github-contribution-grid-snake-dark.svg"/>
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Fanllylps/Fanllylps/output/github-contribution-grid-snake.svg"/>
+  <img alt="An animated snake collects the squares on Alfan's GitHub contribution calendar." src="https://raw.githubusercontent.com/Fanllylps/Fanllylps/output/github-contribution-grid-snake.svg"/>
 </picture>
 
 <p align="center"><sub>Most of my code lives in private repositories. Happy to walk you through it, just reach out.</sub></p>
