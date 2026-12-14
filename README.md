@@ -1,3 +1,4 @@
+![Lain Iwakura from Serial Experiments Lain reaching out in front of a screen of CSS code.](./assets/lain.webp)
 
 # Alfan Januar
 
