@@ -4,7 +4,7 @@
 
 I build Android apps and small AI-powered tools.<br>I turn my class notes into interactive websites and make short 3D animations.
 
-[Portfolio](https://alfan-januar.my.id) · [Alfan Studio](https://alfanstudio.cv) · [LinkedIn](https://www.linkedin.com/in/alfan-januar-5a1a39308)
+[Portfolio](https://alfanjanuar.tech/) · [Alfan Studio](https://alfanstudio.cv) · [LinkedIn](https://www.linkedin.com/in/alfan-januar-5a1a39308)
 
 ## Selected work
 
