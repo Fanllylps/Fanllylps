@@ -9,3 +9,5 @@ I build Android apps and small AI-powered tools.<br>I turn my class notes into i
 ## Selected work
 
 **[Valencia E64](https://alfanstudio.cv/karya/valencia-e64/)** &nbsp; Compare a 5‑second espresso machine render with my 15‑second edit.
+
+**[subcek](https://github.com/Fanllylps/subcek)** &nbsp; Check SRT and WebVTT subtitles for overlaps and rushed lines before you export a video. One Python file, no dependencies.
